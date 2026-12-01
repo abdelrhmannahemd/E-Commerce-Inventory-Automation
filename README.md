@@ -31,7 +31,7 @@ The automation consists of six nodes:
 5. Code in JavaScript1
 6. Send a Message (Gmail)
 
-![n8n Inventory Automation Workflow](images/workflow.svg)
+Workflow diagram: [Open workflow.svg](images/workflow.svg)
 
 ## Workflow Explanation
 
@@ -91,9 +91,7 @@ Sends an automated email containing:
 - Out of Stock product details.
 - A link to the complete Google Sheets report.
 
-The following visual summarizes the captured email report layout and its reported figures.
-
-![Automated Gmail Inventory Report](images/gmail-report.svg)
+The email report screenshot is available as a separate file: [Open gmail-report.svg](images/gmail-report.svg).
 
 ## Test Execution Results
 
