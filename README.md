@@ -20,6 +20,8 @@ The workflow retrieves inventory data from SQL Server, processes and classifies 
 
 ## Workflow Architecture
 
+The diagram below summarizes the six-node n8n workflow.
+
 The automation consists of six nodes:
 
 1. Schedule Trigger
@@ -29,7 +31,7 @@ The automation consists of six nodes:
 5. Code in JavaScript1
 6. Send a Message (Gmail)
 
-![n8n Inventory Automation Workflow](images/workflow.png)
+![n8n Inventory Automation Workflow](images/workflow.svg)
 
 ## Workflow Explanation
 
@@ -89,7 +91,9 @@ Sends an automated email containing:
 - Out of Stock product details.
 - A link to the complete Google Sheets report.
 
-![Automated Gmail Inventory Report](images/gmail-report.png)
+The following visual summarizes the captured email report layout and its reported figures.
+
+![Automated Gmail Inventory Report](images/gmail-report.svg)
 
 ## Test Execution Results
 
@@ -123,8 +127,8 @@ It automates inventory checks, updates the reporting sheet, and sends stock aler
 E-Commerce-Inventory-Automation/
 ├── README.md
 └── images/
-    ├── workflow.png
-    └── gmail-report.png
+    ├── workflow.svg
+    └── gmail-report.svg
 ```
 
 ---
