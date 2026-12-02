@@ -31,8 +31,6 @@ The automation consists of six nodes:
 5. Code in JavaScript1
 6. Send a Message (Gmail)
 
-![Complete n8n Inventory Automation Workflow](images/workflow.svg)
-
 ## Workflow Explanation
 
 ### 1. Schedule Trigger
@@ -91,8 +89,6 @@ Sends an automated email containing:
 - Out of Stock product details.
 - A link to the complete Google Sheets report.
 
-![Gmail Low Stock Report](images/gmail-report.svg)
-
 ## Test Execution Results
 
 The following figures are from the captured test execution email report.
@@ -113,12 +109,4 @@ The following figures are from the captured test execution email report.
 | Reorder Level | 128 |
 | Stock Shortage | 128 |
 
-## Project Outcome
-
-This project demonstrates how workflow automation can connect a SQL Server database with reporting and email services.
-
-It automates inventory checks, updates the reporting sheet, and sends stock alerts to help the responsible team monitor inventory and identify products that may need replenishment.
-
 ---
-
-**Note:** This repository documents the workflow and its captured test results. Database credentials, API keys, and other sensitive connection details should never be committed to source control.
