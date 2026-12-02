@@ -20,8 +20,6 @@ The workflow retrieves inventory data from SQL Server, processes and classifies 
 
 ## Workflow Architecture
 
-The complete n8n workflow screenshot is shown below.
-
 The automation consists of six nodes:
 
 1. Schedule Trigger
